@@ -12,6 +12,5 @@ for i, trees in enumerate(forest):
                     r - j + i in forest[j + r - top_left] and
                     top_left - j + i in forest[i + r - top_left]):
                     squares += 1
-                    
-        
+
 print(squares)
