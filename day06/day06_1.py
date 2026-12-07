@@ -22,7 +22,7 @@ class Grid:
     def is_corner(self, x):
         return len(self.grid[x]) == 2
      
-   def n_steps(self, x, n):
+    def n_steps(self, x, n):
         current = {x}
         reached = {x}
         for _ in range(n):
